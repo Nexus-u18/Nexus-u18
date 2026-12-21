@@ -21,7 +21,7 @@
 
 ---
 
-<h2> <code> THE HUMAN BEHIND THE CODE</code></h2>
+<h2> <code>THE HUMAN BEHIND THE CODE</code></h2>
 
 <img align="right" width="190" src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="Developer animation" />
 
@@ -49,7 +49,7 @@ const lenin = {
 
 ---
 
-<h2> <code> QUESTS COMPLETED</code></h2>
+<h2> <code>QUESTS COMPLETED</code></h2>
 
 <table>
   <tr>
@@ -70,7 +70,7 @@ const lenin = {
 
 ---
 
-<h2> <code> MY TOOLKIT</code></h2>
+<h2> <code>MY TOOLKIT</code></h2>
 
 <div align="center">
 
@@ -120,7 +120,7 @@ const lenin = {
 
 ---
 
-<h2> <code> THE GITHUB ARCADE</code></h2>
+<h2> <code>THE GITHUB ARCADE</code></h2>
 
 <div align="center">
 
@@ -132,7 +132,7 @@ const lenin = {
 
 ---
 
-<h2> <code> EVERY COMMIT COUNTS</code></h2>
+<h2> <code>EVERY COMMIT COUNTS</code></h2>
 
 <div align="center">
 
@@ -144,7 +144,7 @@ const lenin = {
 
 ---
 
-<h2> <code>07 / LET'S CONNECT</code></h2>
+<h2> <code>LET'S CONNECT</code></h2>
 
 <div align="center">
 
