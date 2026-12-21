@@ -94,7 +94,7 @@ Tools
 
 ---
 
-<h2> <code> CURRENTLY BUILDING</code></h2>
+<h2> <code>CURRENTLY BUILDING</code></h2>
 
 <div align="center">
 
