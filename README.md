@@ -4,7 +4,7 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Lenin+Kamboj+%F0%9F%91%BE;CS+Undergrad+%40+Manipal+University+Jaipur;Building+ideas+into+real+projects;Learning.+Building.+Improving." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Lenin+Kamboj;CS+Undergrad+%40+Manipal+University+Jaipur;Building+ideas+into+real+projects;Learning.+Building.+Improving." alt="Typing SVG" />
 
   <p>
     <b> Computer Science Student</b> &nbsp; • &nbsp;
