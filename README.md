@@ -74,19 +74,19 @@ const lenin = {
 
 <div align="center">
 
-** Languages**
+Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,c,js" alt="Java, Python, C and JavaScript" />
 
-** Frontend**
+Frontend
 
 <img src="https://skillicons.dev/icons?i=html,css,vue,react,tailwind,vite" alt="HTML, CSS, Vue, React, Tailwind and Vite" />
 
-** Backend & Data**
+Backend & Data
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB and MySQL" />
 
-** Tools**
+Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" alt="Git, GitHub, VS Code and IntelliJ IDEA" />
 
