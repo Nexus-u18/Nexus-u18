@@ -7,9 +7,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Lenin+Kamboj+%F0%9F%91%BE;CS+Undergrad+%40+Manipal+University+Jaipur;Building+ideas+into+real+projects;Learning.+Building.+Improving." alt="Typing SVG" />
 
   <p>
-    <b>💻 Computer Science Student</b> &nbsp; • &nbsp;
-    <b>⚡ Developer in Progress</b> &nbsp; • &nbsp;
-    <b>🚀 Builder</b>
+    <b> Computer Science Student</b> &nbsp; • &nbsp;
+    <b> Developer in Progress</b> &nbsp; • &nbsp;
+    <b> Builder</b>
   </p>
 
   <a href="https://growfied-new-one.vercel.app/">
@@ -21,7 +21,7 @@
 
 ---
 
-<h2>👾 <code>01 / THE HUMAN BEHIND THE CODE</code></h2>
+<h2> <code> THE HUMAN BEHIND THE CODE</code></h2>
 
 <img align="right" width="190" src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="Developer animation" />
 
@@ -36,31 +36,31 @@ const lenin = {
   ],
   currentlyLearning: "Java & Full-Stack Development",
   mindset: "Learn by building",
-  status: "Turning ideas into projects 🚀"
+  status: "Turning ideas into projects "
 };
 ```
 
-- 🎓 Computer Science undergraduate at **Manipal University Jaipur**
-- 🛠️ I learn best by building, experimenting, and debugging.
-- 🧠 Interested in problem-solving and developing useful software.
-- 🌱 Always exploring something new and improving my fundamentals.
+-  Computer Science undergraduate at **Manipal University Jaipur**
+-  I learn best by building, experimenting, and debugging.
+-  Interested in problem-solving and developing useful software.
+-  Always exploring something new and improving my fundamentals.
 
 <br clear="right"/>
 
 ---
 
-<h2>🏆 <code>02 / QUESTS COMPLETED</code></h2>
+<h2> <code> QUESTS COMPLETED</code></h2>
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <h3>🥈 IIT Patna Hackathon</h3>
+      <h3> IIT Patna Hackathon</h3>
       <b>2nd Place</b>
       <br/>
       <sub>Built under pressure. Learned through execution.</sub>
     </td>
     <td width="50%" align="center">
-      <h3>🎯 IIIT Delhi CiPD Ideathon</h3>
+      <h3> IIIT Delhi CiPD Ideathon</h3>
       <b>Finalist</b>
       <br/>
       <sub>Ideas, collaboration, and problem-solving.</sub>
@@ -70,23 +70,23 @@ const lenin = {
 
 ---
 
-<h2>⚙️ <code>03 / MY TOOLKIT</code></h2>
+<h2> <code> MY TOOLKIT</code></h2>
 
 <div align="center">
 
-**💻 Languages**
+** Languages**
 
 <img src="https://skillicons.dev/icons?i=java,python,c,js" alt="Java, Python, C and JavaScript" />
 
-**🎨 Frontend**
+** Frontend**
 
 <img src="https://skillicons.dev/icons?i=html,css,vue,react,tailwind,vite" alt="HTML, CSS, Vue, React, Tailwind and Vite" />
 
-**🔧 Backend & Data**
+** Backend & Data**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB and MySQL" />
 
-**🛠️ Tools**
+** Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" alt="Git, GitHub, VS Code and IntelliJ IDEA" />
 
@@ -94,11 +94,11 @@ const lenin = {
 
 ---
 
-<h2>🚀 <code>04 / CURRENTLY BUILDING</code></h2>
+<h2> <code> CURRENTLY BUILDING</code></h2>
 
 <div align="center">
 
-  <h3>🌱 Growfied</h3>
+  <h3> Growfied</h3>
 
   <p>
     <b>A student-focused platform for career growth, skills, and opportunities.</b>
@@ -120,7 +120,7 @@ const lenin = {
 
 ---
 
-<h2>📊 <code>05 / THE GITHUB ARCADE</code></h2>
+<h2> <code> THE GITHUB ARCADE</code></h2>
 
 <div align="center">
 
@@ -132,7 +132,7 @@ const lenin = {
 
 ---
 
-<h2>🔥 <code>06 / EVERY COMMIT COUNTS</code></h2>
+<h2> <code> EVERY COMMIT COUNTS</code></h2>
 
 <div align="center">
 
@@ -144,7 +144,7 @@ const lenin = {
 
 ---
 
-<h2>🌐 <code>07 / LET'S CONNECT</code></h2>
+<h2> <code>07 / LET'S CONNECT</code></h2>
 
 <div align="center">
 
@@ -157,7 +157,7 @@ const lenin = {
 
   <br/><br/>
 
-  <i>💭 "First make it work. Then make it better."</i>
+  <i> "First make it work. Then make it better."</i>
 
   <br/><br/>
 
